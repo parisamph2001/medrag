@@ -1,0 +1,54 @@
+[
+  {
+    "benchmark": "medquad_known_item",
+    "retriever": "bm25",
+    "n_queries": 2000,
+    "n_qa_pairs": 16407,
+    "corpus_chunks": 31899,
+    "fit_seconds": 1.85,
+    "ms_per_query": 0.67,
+    "hit@1": 0.2535,
+    "hit@5": 0.6315,
+    "hit@10": 0.7775,
+    "mrr": 0.4157758993475664
+  },
+  {
+    "benchmark": "medquad_known_item",
+    "retriever": "tfidf",
+    "n_queries": 2000,
+    "n_qa_pairs": 16407,
+    "corpus_chunks": 31899,
+    "fit_seconds": 7.9,
+    "ms_per_query": 17.8,
+    "hit@1": 0.2715,
+    "hit@5": 0.641,
+    "hit@10": 0.771,
+    "mrr": 0.42557412502519926
+  },
+  {
+    "benchmark": "medquad_known_item",
+    "retriever": "lsa",
+    "n_queries": 2000,
+    "n_qa_pairs": 16407,
+    "corpus_chunks": 31899,
+    "fit_seconds": 7.81,
+    "ms_per_query": 19.83,
+    "hit@1": 0.055,
+    "hit@5": 0.169,
+    "hit@10": 0.242,
+    "mrr": 0.1150579851648082
+  },
+  {
+    "benchmark": "medquad_known_item",
+    "retriever": "hybrid(bm25+lsa)",
+    "n_queries": 2000,
+    "n_qa_pairs": 16407,
+    "corpus_chunks": 31899,
+    "fit_seconds": 8.6,
+    "ms_per_query": 22.57,
+    "hit@1": 0.135,
+    "hit@5": 0.3365,
+    "hit@10": 0.445,
+    "mrr": 0.2386464607453575
+  }
+]

@@ -1,0 +1,28 @@
+paths:
+  medquad_dir: data/MedQuAD
+  liveqa_xml: data/LiveQA_MedicalTask_TREC2017/TestDataset/TREC-2017-LiveQA-Medical-Test-Questions-w-summaries.xml
+  pool_csv: data/MedQuAD/qrels/QA-TestSet-LiveQA-Med-Qrels-2479-Answers/All-2479-Answers-retrieved-from-MedQuAD.csv
+  qrels: data/MedQuAD/qrels/QA-TestSet-LiveQA-Med-Qrels-2479-Answers/All-qrels_LiveQAMed2017-TestQuestions_2479_Judged-Answers.txt
+  index_dir: artifacts
+  reports_dir: reports
+
+chunking:
+  max_words: 160
+  overlap_words: 40
+
+retrieval:
+  top_k: 10
+  lsa_components: 256
+  rrf_k: 60
+
+abstention:
+  target_precision: 0.5     # required precision of answered questions (base rate is ~0.41)
+  confidence_level: 0.8     # Clopper-Pearson lower bound confidence
+  n_splits: 200             # repeated calibration/test splits
+  seed: 7
+
+generation:
+  backend: extractive        # extractive | ollama | openai
+  ollama_model: mistral
+  openai_model: gpt-4o-mini
+  max_passages: 4
